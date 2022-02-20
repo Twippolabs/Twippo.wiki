@@ -1,4 +1,4 @@
-## `border` in Irepub
+## `border` in Twippo
 - `border` can be styled in HTML by writing class `b` to thee elements
 - `border` is completed with `border-width`, `border-style` and `border-color`. those properties are complated width fomula: `b` + `-` + `[value]`.
 - `border` has 5 types: `b`, `b-right`, `b-left`, `b-top`, `b-bottom`.
